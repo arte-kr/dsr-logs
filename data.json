@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T09:54:02",
+  "generated_at": "2026-12-01T09:59:01",
   "dates": [
     "2026-12-01",
     "2026-11-30",
@@ -171,25 +171,6 @@
   ],
   "records": {
     "2026-12-01": {
-      "BUSAN": {
-        "branch_code": "AMBS",
-        "display_name": "아르떼뮤지엄 부산",
-        "status": "running",
-        "start_time": "09:51:51",
-        "end_time": "—",
-        "duration_sec": 0,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": null,
-        "mail_status": null,
-        "kpi_status": null,
-        "slack_status": null,
-        "is_retry": false,
-        "log_file": ""
-      },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
@@ -221,72 +202,6 @@
       }
     },
     "2026-11-30": {
-      "BUSAN": {
-        "branch_code": "AMBS",
-        "display_name": "아르떼뮤지엄 부산",
-        "status": "error",
-        "start_time": "07:45:14",
-        "end_time": "08:00:11",
-        "duration_sec": 897,
-        "error_count": 5,
-        "warning_count": 2,
-        "error_summary": "P2→P1 처리 중단 — 종료코드 1",
-        "error_lines": [
-          "07:59:18 [ERROR] 처리 중단 — 사유: 메일 발송 실패 (날짜: 2026-11-30, 오류: (-2147352567, '예외가 발생했습니다.', (4096, 'Microsoft Outlook', '대화 상자가 열려 있기 때문에 Outlook에서 이 작업을 수행할 수 없습니다. 대화 상자를 닫고 다시 시도해 보세요.', None, 0, -2147467259), None))",
-          "07:59:39 [ERROR] 처리 중단 — 사유: 메일 발송 실패 (날짜: 2026-11-30, 오류: (-2147352567, '예외가 발생했습니다.', (4096, 'Microsoft Outlook', '대화 상자가 열려 있기 때문에 Outlook에서 이 작업을 수행할 수 없습니다. 대화 상자를 닫고 다시 시도해 보세요.', None, 0, -2147467259), None))",
-          "08:00:10 [ERROR] 처리 중단 — 사유: 메일 발송 실패 (날짜: 2026-11-30, 오류: (-2147352567, '예외가 발생했습니다.', (4096, 'Microsoft Outlook', '대화 상자가 열려 있기 때문에 Outlook에서 이 작업을 수행할 수 없습니다. 대화 상자를 닫고 다시 시도해 보세요.', None, 0, -2147467259), None))",
-          "08:00:10 [ERROR] 처리 중단 — 사유: 발송 실패 (재시도 포함 3회 시도, 날짜: 2026-11-30)",
-          "08:00:11 [ERROR] [P1-5] 메일 발송 실패 — 2026-11-30"
-        ],
-        "warning_lines": [
-          "07:59:18 [WARNING] 발송 실패 (1/2) — 5초 후 재시도 (날짜: 2026-11-30)",
-          "07:59:39 [WARNING] 발송 실패 (2/2) — 15초 후 재시도 (날짜: 2026-11-30)"
-        ],
-        "file_status": "완료",
-        "mail_status": "중단",
-        "kpi_status": null,
-        "slack_status": "중단",
-        "is_retry": false,
-        "log_file": "",
-        "error_first_seen": "2026-12-01T08:04:02"
-      },
-      "ISLAND": {
-        "branch_code": "AMJJ",
-        "display_name": "아르떼뮤지엄 제주",
-        "status": "error",
-        "start_time": "07:00:17",
-        "end_time": "07:17:52",
-        "duration_sec": 1054,
-        "error_count": 4,
-        "warning_count": 0,
-        "error_summary": "P2→P1 처리 중단 — 종료코드 1",
-        "error_lines": [
-          "07:17:49 [ERROR] [P1-4 STEP6] 검증 실패 — POS매출 J1 = 오류 (당월전체/당월제외 수치 불일치)",
-          "07:17:51 [ERROR] [P1-4 STEP5] 중단 — 사유: [P1-4 STEP6] 검증 실패 — POS매출 J1 = 오류 (당월전체/당월제외 수치 불일치)",
-          "07:17:52 [ERROR] [2026-11-30] 사이트 검증 실패: [P1-4 STEP5] 중단 — 사유: [P1-4 STEP6] 검증 실패 — POS매출 J1 = 오류 (당월전체/당월제외 수치 불일치)",
-          "07:17:52 [ERROR] 처리 실패 [2026-11-30]: [2026-11-30] 사이트 검증 실패: [P1-4 STEP5] 중단 — 사유: [P1-4 STEP6] 검증 실패 — POS매출 J1 = 오류 (당월전체/당월제외 수치 불일치)"
-        ],
-        "warning_lines": [],
-        "file_status": "중단",
-        "mail_status": null,
-        "kpi_status": null,
-        "slack_status": "중단",
-        "is_retry": false,
-        "log_file": "",
-        "sub_status": [
-          {
-            "label": "플팝카페",
-            "status": "error",
-            "end_time": "07:50:22",
-            "duration_sec": 0,
-            "error_count": 1,
-            "warning_count": 0,
-            "error_summary": "선행 프로그램 미완료로 작업 중단 — 선행 로그 처리기간 불일치(기대=2026-11-30, 실제=None): 261130_ISLAND_P2P1.json",
-            "log_file_name": "261130_플팝카페_자동화.json"
-          }
-        ],
-        "error_first_seen": "2026-12-01T08:04:02"
-      },
       "VALLEY": {
         "branch_code": "AMGN",
         "display_name": "아르떼뮤지엄 강릉",
@@ -305,6 +220,39 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
+      },
+      "BUSAN": {
+        "branch_code": "AMBS",
+        "display_name": "아르떼뮤지엄 부산",
+        "status": "success",
+        "start_time": "09:51:51",
+        "end_time": "09:57:16",
+        "duration_sec": 325,
+        "error_count": 0,
+        "warning_count": 1,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [
+          "09:51:58 [WARNING] manifest 항목 없음 + 편의점 데이터 없음 — P2-3 실행 여부 확인 필요"
+        ],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": "",
+        "error_recovered": {
+          "first_seen": "2026-12-01T08:04:02",
+          "recovered_at": "2026-12-01T09:59:01",
+          "summary": "P2→P1 처리 중단 — 종료코드 1",
+          "error_lines": [
+            "07:59:18 [ERROR] 처리 중단 — 사유: 메일 발송 실패 (날짜: 2026-11-30, 오류: (-2147352567, '예외가 발생했습니다.', (4096, 'Microsoft Outlook', '대화 상자가 열려 있기 때문에 Outlook에서 이 작업을 수행할 수 없습니다. 대화 상자를 닫고 다시 시도해 보세요.', None, 0, -2147467259), None))",
+            "07:59:39 [ERROR] 처리 중단 — 사유: 메일 발송 실패 (날짜: 2026-11-30, 오류: (-2147352567, '예외가 발생했습니다.', (4096, 'Microsoft Outlook', '대화 상자가 열려 있기 때문에 Outlook에서 이 작업을 수행할 수 없습니다. 대화 상자를 닫고 다시 시도해 보세요.', None, 0, -2147467259), None))",
+            "08:00:10 [ERROR] 처리 중단 — 사유: 메일 발송 실패 (날짜: 2026-11-30, 오류: (-2147352567, '예외가 발생했습니다.', (4096, 'Microsoft Outlook', '대화 상자가 열려 있기 때문에 Outlook에서 이 작업을 수행할 수 없습니다. 대화 상자를 닫고 다시 시도해 보세요.', None, 0, -2147467259), None))",
+            "08:00:10 [ERROR] 처리 중단 — 사유: 발송 실패 (재시도 포함 3회 시도, 날짜: 2026-11-30)",
+            "08:00:11 [ERROR] [P1-5] 메일 발송 실패 — 2026-11-30"
+          ]
+        }
       },
       "KIDS": {
         "branch_code": "AKJJ",
@@ -343,16 +291,53 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
+      },
+      "ISLAND": {
+        "branch_code": "AMJJ",
+        "display_name": "아르떼뮤지엄 제주",
+        "status": "error",
+        "start_time": "07:00:17",
+        "end_time": "07:17:52",
+        "duration_sec": 1054,
+        "error_count": 4,
+        "warning_count": 0,
+        "error_summary": "P2→P1 처리 중단 — 종료코드 1",
+        "error_lines": [
+          "07:17:49 [ERROR] [P1-4 STEP6] 검증 실패 — POS매출 J1 = 오류 (당월전체/당월제외 수치 불일치)",
+          "07:17:51 [ERROR] [P1-4 STEP5] 중단 — 사유: [P1-4 STEP6] 검증 실패 — POS매출 J1 = 오류 (당월전체/당월제외 수치 불일치)",
+          "07:17:52 [ERROR] [2026-11-30] 사이트 검증 실패: [P1-4 STEP5] 중단 — 사유: [P1-4 STEP6] 검증 실패 — POS매출 J1 = 오류 (당월전체/당월제외 수치 불일치)",
+          "07:17:52 [ERROR] 처리 실패 [2026-11-30]: [2026-11-30] 사이트 검증 실패: [P1-4 STEP5] 중단 — 사유: [P1-4 STEP6] 검증 실패 — POS매출 J1 = 오류 (당월전체/당월제외 수치 불일치)"
+        ],
+        "warning_lines": [],
+        "file_status": "중단",
+        "mail_status": null,
+        "kpi_status": null,
+        "slack_status": "중단",
+        "is_retry": false,
+        "log_file": "",
+        "sub_status": [
+          {
+            "label": "플팝카페",
+            "status": "error",
+            "end_time": "07:50:22",
+            "duration_sec": 0,
+            "error_count": 1,
+            "warning_count": 0,
+            "error_summary": "선행 프로그램 미완료로 작업 중단 — 선행 로그 처리기간 불일치(기대=2026-11-30, 실제=None): 261130_ISLAND_P2P1.json",
+            "log_file_name": "261130_플팝카페_자동화.json"
+          }
+        ],
+        "error_first_seen": "2026-12-01T08:04:02"
       }
     },
     "2026-11-29": {
-      "BUSAN": {
-        "branch_code": "AMBS",
-        "display_name": "아르떼뮤지엄 부산",
+      "VALLEY": {
+        "branch_code": "AMGN",
+        "display_name": "아르떼뮤지엄 강릉",
         "status": "success",
-        "start_time": "07:45:14",
-        "end_time": "07:59:47",
-        "duration_sec": 873,
+        "start_time": "07:30:17",
+        "end_time": "07:48:31",
+        "duration_sec": 1093,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -365,44 +350,13 @@
         "is_retry": false,
         "log_file": ""
       },
-      "ISLAND": {
-        "branch_code": "AMJJ",
-        "display_name": "아르떼뮤지엄 제주",
+      "BUSAN": {
+        "branch_code": "AMBS",
+        "display_name": "아르떼뮤지엄 부산",
         "status": "success",
-        "start_time": "07:00:18",
-        "end_time": "07:19:06",
-        "duration_sec": 1127,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": "",
-        "sub_status": [
-          {
-            "label": "플팝카페",
-            "status": "success",
-            "end_time": "07:54:30",
-            "duration_sec": 246,
-            "error_count": 0,
-            "warning_count": 0,
-            "error_summary": "",
-            "log_file_name": "261129_플팝카페_자동화.json"
-          }
-        ]
-      },
-      "VALLEY": {
-        "branch_code": "AMGN",
-        "display_name": "아르떼뮤지엄 강릉",
-        "status": "success",
-        "start_time": "07:30:17",
-        "end_time": "07:48:31",
-        "duration_sec": 1093,
+        "start_time": "07:45:14",
+        "end_time": "07:59:47",
+        "duration_sec": 873,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -452,35 +406,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-11-28": {
-      "BUSAN": {
-        "branch_code": "AMBS",
-        "display_name": "아르떼뮤지엄 부산",
-        "status": "success",
-        "start_time": "07:45:13",
-        "end_time": "07:59:43",
-        "duration_sec": 869,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": ""
       },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:18",
-        "end_time": "07:19:28",
-        "duration_sec": 1150,
+        "end_time": "07:19:06",
+        "duration_sec": 1127,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -496,15 +429,17 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:54:11",
-            "duration_sec": 228,
+            "end_time": "07:54:30",
+            "duration_sec": 246,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261128_플팝카페_자동화.json"
+            "log_file_name": "261129_플팝카페_자동화.json"
           }
         ]
-      },
+      }
+    },
+    "2026-11-28": {
       "VALLEY": {
         "branch_code": "AMGN",
         "display_name": "아르떼뮤지엄 강릉",
@@ -512,6 +447,25 @@
         "start_time": "07:30:17",
         "end_time": "07:48:26",
         "duration_sec": 1088,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
+      },
+      "BUSAN": {
+        "branch_code": "AMBS",
+        "display_name": "아르떼뮤지엄 부산",
+        "status": "success",
+        "start_time": "07:45:13",
+        "end_time": "07:59:43",
+        "duration_sec": 869,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -561,35 +515,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-11-27": {
-      "BUSAN": {
-        "branch_code": "AMBS",
-        "display_name": "아르떼뮤지엄 부산",
-        "status": "success",
-        "start_time": "07:45:13",
-        "end_time": "07:59:42",
-        "duration_sec": 868,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": ""
       },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
-        "start_time": "07:00:17",
-        "end_time": "07:18:09",
-        "duration_sec": 1071,
+        "start_time": "07:00:18",
+        "end_time": "07:19:28",
+        "duration_sec": 1150,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -605,15 +538,17 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:54:18",
-            "duration_sec": 235,
+            "end_time": "07:54:11",
+            "duration_sec": 228,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261127_플팝카페_자동화.json"
+            "log_file_name": "261128_플팝카페_자동화.json"
           }
         ]
-      },
+      }
+    },
+    "2026-11-27": {
       "VALLEY": {
         "branch_code": "AMGN",
         "display_name": "아르떼뮤지엄 강릉",
@@ -621,6 +556,25 @@
         "start_time": "07:30:17",
         "end_time": "07:48:23",
         "duration_sec": 1085,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
+      },
+      "BUSAN": {
+        "branch_code": "AMBS",
+        "display_name": "아르떼뮤지엄 부산",
+        "status": "success",
+        "start_time": "07:45:13",
+        "end_time": "07:59:42",
+        "duration_sec": 868,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -670,35 +624,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-11-26": {
-      "BUSAN": {
-        "branch_code": "AMBS",
-        "display_name": "아르떼뮤지엄 부산",
-        "status": "success",
-        "start_time": "07:45:14",
-        "end_time": "07:59:41",
-        "duration_sec": 867,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": ""
       },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:17:37",
-        "duration_sec": 1040,
+        "end_time": "07:18:09",
+        "duration_sec": 1071,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -714,15 +647,17 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:54:00",
-            "duration_sec": 218,
+            "end_time": "07:54:18",
+            "duration_sec": 235,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261126_플팝카페_자동화.json"
+            "log_file_name": "261127_플팝카페_자동화.json"
           }
         ]
-      },
+      }
+    },
+    "2026-11-26": {
       "VALLEY": {
         "branch_code": "AMGN",
         "display_name": "아르떼뮤지엄 강릉",
@@ -730,6 +665,25 @@
         "start_time": "07:30:17",
         "end_time": "07:48:22",
         "duration_sec": 1085,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
+      },
+      "BUSAN": {
+        "branch_code": "AMBS",
+        "display_name": "아르떼뮤지엄 부산",
+        "status": "success",
+        "start_time": "07:45:14",
+        "end_time": "07:59:41",
+        "duration_sec": 867,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -779,37 +733,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-11-25": {
-      "BUSAN": {
-        "branch_code": "AMBS",
-        "display_name": "아르떼뮤지엄 부산",
-        "status": "success",
-        "start_time": "07:45:14",
-        "end_time": "07:59:50",
-        "duration_sec": 876,
-        "error_count": 0,
-        "warning_count": 1,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [
-          "07:58:50 [WARNING] [P1-4 STEP6] 닫기 실패 (저장은 완료): Open.Close"
-        ],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": ""
       },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:18:00",
-        "duration_sec": 1063,
+        "end_time": "07:17:37",
+        "duration_sec": 1040,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -825,15 +756,17 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:53:53",
-            "duration_sec": 211,
+            "end_time": "07:54:00",
+            "duration_sec": 218,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261125_플팝카페_자동화.json"
+            "log_file_name": "261126_플팝카페_자동화.json"
           }
         ]
-      },
+      }
+    },
+    "2026-11-25": {
       "VALLEY": {
         "branch_code": "AMGN",
         "display_name": "아르떼뮤지엄 강릉",
@@ -846,6 +779,27 @@
         "error_summary": "",
         "error_lines": [],
         "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
+      },
+      "BUSAN": {
+        "branch_code": "AMBS",
+        "display_name": "아르떼뮤지엄 부산",
+        "status": "success",
+        "start_time": "07:45:14",
+        "end_time": "07:59:50",
+        "duration_sec": 876,
+        "error_count": 0,
+        "warning_count": 1,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [
+          "07:58:50 [WARNING] [P1-4 STEP6] 닫기 실패 (저장은 완료): Open.Close"
+        ],
         "file_status": "완료",
         "mail_status": "완료",
         "kpi_status": "완료",
@@ -890,37 +844,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-11-24": {
-      "BUSAN": {
-        "branch_code": "AMBS",
-        "display_name": "아르떼뮤지엄 부산",
-        "status": "success",
-        "start_time": "07:45:15",
-        "end_time": "07:59:43",
-        "duration_sec": 868,
-        "error_count": 0,
-        "warning_count": 1,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [
-          "07:58:44 [WARNING] [P1-4 STEP6] 닫기 실패 (저장은 완료): Open.Close"
-        ],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": ""
       },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
-        "start_time": "07:00:18",
-        "end_time": "08:19:22",
-        "duration_sec": 4744,
+        "start_time": "07:00:17",
+        "end_time": "07:18:00",
+        "duration_sec": 1063,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -936,15 +867,17 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "08:51:17",
-            "duration_sec": 221,
+            "end_time": "07:53:53",
+            "duration_sec": 211,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261124_플팝카페_자동화.json"
+            "log_file_name": "261125_플팝카페_자동화.json"
           }
         ]
-      },
+      }
+    },
+    "2026-11-24": {
       "VALLEY": {
         "branch_code": "AMGN",
         "display_name": "아르떼뮤지엄 강릉",
@@ -957,6 +890,27 @@
         "error_summary": "",
         "error_lines": [],
         "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
+      },
+      "BUSAN": {
+        "branch_code": "AMBS",
+        "display_name": "아르떼뮤지엄 부산",
+        "status": "success",
+        "start_time": "07:45:15",
+        "end_time": "07:59:43",
+        "duration_sec": 868,
+        "error_count": 0,
+        "warning_count": 1,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [
+          "07:58:44 [WARNING] [P1-4 STEP6] 닫기 실패 (저장은 완료): Open.Close"
+        ],
         "file_status": "완료",
         "mail_status": "완료",
         "kpi_status": "완료",
@@ -1001,6 +955,37 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
+      },
+      "ISLAND": {
+        "branch_code": "AMJJ",
+        "display_name": "아르떼뮤지엄 제주",
+        "status": "success",
+        "start_time": "07:00:18",
+        "end_time": "08:19:22",
+        "duration_sec": 4744,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": "",
+        "sub_status": [
+          {
+            "label": "플팝카페",
+            "status": "success",
+            "end_time": "08:51:17",
+            "duration_sec": 221,
+            "error_count": 0,
+            "warning_count": 0,
+            "error_summary": "",
+            "log_file_name": "261124_플팝카페_자동화.json"
+          }
+        ]
       }
     },
     "2026-11-23": {
