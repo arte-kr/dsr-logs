@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T09:09:01",
+  "generated_at": "2026-12-09T09:14:01",
   "dates": [
     "2026-12-09",
     "2026-12-08",
@@ -180,29 +180,6 @@
   "records": {
     "2026-12-09": {},
     "2026-12-08": {
-      "KIDS": {
-        "branch_code": "AKJJ",
-        "display_name": "아르떼키즈파크 제주",
-        "status": "error",
-        "start_time": "08:00:14",
-        "end_time": "08:07:27",
-        "duration_sec": 433,
-        "error_count": 2,
-        "warning_count": 0,
-        "error_summary": "P2→P1 처리 중단 — 종료코드 1",
-        "error_lines": [
-          "08:07:16 [ERROR] ⛔ POS_당일매출상세현황 검증 오류: A3 = '오류'",
-          "08:07:16 [ERROR] 검증 중단: POS_당일매출상세현황 A3 오류 — 수동 확인 필요"
-        ],
-        "warning_lines": [],
-        "file_status": "중단",
-        "mail_status": null,
-        "kpi_status": null,
-        "slack_status": "중단",
-        "is_retry": false,
-        "log_file": "",
-        "error_first_seen": "2026-12-09T08:09:01"
-      },
       "OCEAN": {
         "branch_code": "AMYS",
         "display_name": "아르떼뮤지엄 여수",
@@ -290,28 +267,32 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-07": {
+      },
       "KIDS": {
         "branch_code": "AKJJ",
         "display_name": "아르떼키즈파크 제주",
-        "status": "success",
+        "status": "error",
         "start_time": "08:00:14",
-        "end_time": "09:12:33",
-        "duration_sec": 4339,
-        "error_count": 0,
+        "end_time": "08:07:27",
+        "duration_sec": 433,
+        "error_count": 2,
         "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
+        "error_summary": "P2→P1 처리 중단 — 종료코드 1",
+        "error_lines": [
+          "08:07:16 [ERROR] ⛔ POS_당일매출상세현황 검증 오류: A3 = '오류'",
+          "08:07:16 [ERROR] 검증 중단: POS_당일매출상세현황 A3 오류 — 수동 확인 필요"
+        ],
         "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
+        "file_status": "중단",
+        "mail_status": null,
+        "kpi_status": null,
+        "slack_status": "중단",
         "is_retry": false,
-        "log_file": ""
-      },
+        "log_file": "",
+        "error_first_seen": "2026-12-09T08:09:01"
+      }
+    },
+    "2026-12-07": {
       "OCEAN": {
         "branch_code": "AMYS",
         "display_name": "아르떼뮤지엄 여수",
@@ -399,16 +380,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-06": {
+      },
       "KIDS": {
         "branch_code": "AKJJ",
         "display_name": "아르떼키즈파크 제주",
         "status": "success",
-        "start_time": "08:00:13",
-        "end_time": "08:15:56",
-        "duration_sec": 943,
+        "start_time": "08:00:14",
+        "end_time": "09:12:33",
+        "duration_sec": 4339,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -420,7 +399,9 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
+      }
+    },
+    "2026-12-06": {
       "OCEAN": {
         "branch_code": "AMYS",
         "display_name": "아르떼뮤지엄 여수",
@@ -508,16 +489,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-05": {
+      },
       "KIDS": {
         "branch_code": "AKJJ",
         "display_name": "아르떼키즈파크 제주",
         "status": "success",
         "start_time": "08:00:13",
-        "end_time": "08:22:05",
-        "duration_sec": 1311,
+        "end_time": "08:15:56",
+        "duration_sec": 943,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -529,7 +508,9 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
+      }
+    },
+    "2026-12-05": {
       "OCEAN": {
         "branch_code": "AMYS",
         "display_name": "아르떼뮤지엄 여수",
@@ -617,16 +598,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-04": {
+      },
       "KIDS": {
         "branch_code": "AKJJ",
         "display_name": "아르떼키즈파크 제주",
         "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:15:39",
-        "duration_sec": 925,
+        "start_time": "08:00:13",
+        "end_time": "08:22:05",
+        "duration_sec": 1311,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -638,7 +617,9 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
+      }
+    },
+    "2026-12-04": {
       "OCEAN": {
         "branch_code": "AMYS",
         "display_name": "아르떼뮤지엄 여수",
@@ -726,16 +707,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-03": {
+      },
       "KIDS": {
         "branch_code": "AKJJ",
         "display_name": "아르떼키즈파크 제주",
         "status": "success",
         "start_time": "08:00:14",
-        "end_time": "08:16:03",
-        "duration_sec": 948,
+        "end_time": "08:15:39",
+        "duration_sec": 925,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -747,7 +726,9 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
+      }
+    },
+    "2026-12-03": {
       "OCEAN": {
         "branch_code": "AMYS",
         "display_name": "아르떼뮤지엄 여수",
@@ -835,16 +816,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-02": {
+      },
       "KIDS": {
         "branch_code": "AKJJ",
         "display_name": "아르떼키즈파크 제주",
         "status": "success",
         "start_time": "08:00:14",
-        "end_time": "08:15:38",
-        "duration_sec": 924,
+        "end_time": "08:16:03",
+        "duration_sec": 948,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -856,7 +835,9 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
+      }
+    },
+    "2026-12-02": {
       "OCEAN": {
         "branch_code": "AMYS",
         "display_name": "아르떼뮤지엄 여수",
@@ -941,6 +922,25 @@
         "start_time": "07:30:17",
         "end_time": "07:47:46",
         "duration_sec": 1048,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
+      },
+      "KIDS": {
+        "branch_code": "AKJJ",
+        "display_name": "아르떼키즈파크 제주",
+        "status": "success",
+        "start_time": "08:00:14",
+        "end_time": "08:15:38",
+        "duration_sec": 924,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
