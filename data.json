@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T08:00:05",
+  "generated_at": "2026-12-21T08:05:03",
   "dates": [
     "2026-12-21",
     "2026-12-20",
@@ -191,11 +191,30 @@
   ],
   "records": {
     "2026-12-21": {
-      "BUSAN": {
-        "branch_code": "AMBS",
-        "display_name": "아르떼뮤지엄 부산",
+      "OCEAN": {
+        "branch_code": "AMYS",
+        "display_name": "아르떼뮤지엄 여수",
         "status": "running",
-        "start_time": "07:45:14",
+        "start_time": "08:00:14",
+        "end_time": "—",
+        "duration_sec": 0,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": null,
+        "mail_status": null,
+        "kpi_status": null,
+        "slack_status": null,
+        "is_retry": false,
+        "log_file": ""
+      },
+      "KIDS": {
+        "branch_code": "AKJJ",
+        "display_name": "아르떼키즈파크 제주",
+        "status": "running",
+        "start_time": "08:00:14",
         "end_time": "—",
         "duration_sec": 0,
         "error_count": 0,
@@ -227,7 +246,10 @@
         "warning_lines": [],
         "log_file": "",
         "file_status": null,
-        "is_retry": false
+        "is_retry": false,
+        "mail_status": null,
+        "kpi_status": null,
+        "slack_status": null
       },
       "KIDS": {
         "branch_code": "AKJJ",
@@ -244,24 +266,29 @@
         "warning_lines": [],
         "log_file": "",
         "file_status": null,
-        "is_retry": false
+        "is_retry": false,
+        "mail_status": null,
+        "kpi_status": null,
+        "slack_status": null
       },
       "BUSAN": {
         "branch_code": "AMBS",
         "display_name": "아르떼뮤지엄 부산",
-        "status": "error",
-        "end_time": "—",
-        "duration_sec": 0,
-        "error_count": 1,
+        "status": "success",
+        "start_time": "07:45:14",
+        "end_time": "08:00:36",
+        "duration_sec": 921,
+        "error_count": 0,
         "warning_count": 0,
-        "error_summary": "프로그램 미실행",
-        "error_lines": [
-          "2026-12-20 처리 로그가 아직 없습니다."
-        ],
+        "error_summary": "",
+        "error_lines": [],
         "warning_lines": [],
-        "log_file": "",
-        "file_status": null,
-        "is_retry": false
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
       },
       "VALLEY": {
         "branch_code": "AMGN",
