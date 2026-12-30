@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T12:55:02",
+  "generated_at": "2026-12-30T13:00:02",
   "dates": [
     "2026-12-30",
     "2026-12-29",
@@ -256,49 +256,6 @@
       }
     },
     "2026-12-29": {
-      "ISLAND": {
-        "branch_code": "AMJJ",
-        "display_name": "아르떼뮤지엄 제주",
-        "status": "success",
-        "start_time": "10:06:50",
-        "end_time": "10:14:31",
-        "duration_sec": 461,
-        "error_count": 0,
-        "warning_count": 1,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [
-          "10:06:58 [WARNING] manifest 항목 없음 + 편의점 데이터 없음 — P2-3 실행 여부 확인 필요"
-        ],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": "",
-        "sub_status": [
-          {
-            "label": "플팝카페",
-            "status": "success",
-            "end_time": "10:21:30",
-            "duration_sec": 354,
-            "error_count": 1,
-            "warning_count": 1,
-            "error_summary": "",
-            "log_file_name": "261229_플팝카페_자동화.json"
-          }
-        ],
-        "error_recovered": {
-          "first_seen": "2026-12-30T08:00:04",
-          "recovered_at": "2026-12-30T10:15:03",
-          "summary": "P2→P1 처리 중단 — 종료코드 1",
-          "error_lines": [
-            "07:15:14 [ERROR] [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
-            "07:15:14 [ERROR] [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
-            "07:15:14 [ERROR] 처리 실패 [2026-12-29]: [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)"
-          ]
-        }
-      },
       "OCEAN": {
         "branch_code": "AMYS",
         "display_name": "아르떼뮤지엄 여수",
@@ -306,25 +263,6 @@
         "start_time": "08:00:15",
         "end_time": "08:09:27",
         "duration_sec": 552,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": ""
-      },
-      "VALLEY": {
-        "branch_code": "AMGN",
-        "display_name": "아르떼뮤지엄 강릉",
-        "status": "success",
-        "start_time": "07:30:15",
-        "end_time": "07:48:46",
-        "duration_sec": 1111,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -388,21 +326,21 @@
         "is_retry": false,
         "log_file": "",
         "error_first_seen": "2026-12-30T08:20:03"
-      }
-    },
-    "2026-12-28": {
+      },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
-        "start_time": "07:00:17",
-        "end_time": "07:19:03",
-        "duration_sec": 1125,
+        "start_time": "10:06:50",
+        "end_time": "10:14:31",
+        "duration_sec": 461,
         "error_count": 0,
-        "warning_count": 0,
+        "warning_count": 1,
         "error_summary": "",
         "error_lines": [],
-        "warning_lines": [],
+        "warning_lines": [
+          "10:06:58 [WARNING] manifest 항목 없음 + 편의점 데이터 없음 — P2-3 실행 여부 확인 필요"
+        ],
         "file_status": "완료",
         "mail_status": "완료",
         "kpi_status": "완료",
@@ -413,22 +351,32 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "10:15:02",
-            "duration_sec": 253,
-            "error_count": 0,
-            "warning_count": 0,
+            "end_time": "10:21:30",
+            "duration_sec": 354,
+            "error_count": 1,
+            "warning_count": 1,
             "error_summary": "",
-            "log_file_name": "261228_플팝카페_자동화.json"
+            "log_file_name": "261229_플팝카페_자동화.json"
           }
-        ]
+        ],
+        "error_recovered": {
+          "first_seen": "2026-12-30T08:00:04",
+          "recovered_at": "2026-12-30T10:15:03",
+          "summary": "P2→P1 처리 중단 — 종료코드 1",
+          "error_lines": [
+            "07:15:14 [ERROR] [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
+            "07:15:14 [ERROR] [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
+            "07:15:14 [ERROR] 처리 실패 [2026-12-29]: [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)"
+          ]
+        }
       },
-      "OCEAN": {
-        "branch_code": "AMYS",
-        "display_name": "아르떼뮤지엄 여수",
+      "VALLEY": {
+        "branch_code": "AMGN",
+        "display_name": "아르떼뮤지엄 강릉",
         "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:10:47",
-        "duration_sec": 632,
+        "start_time": "07:30:15",
+        "end_time": "07:48:46",
+        "duration_sec": 1111,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -440,14 +388,16 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
-      "VALLEY": {
-        "branch_code": "AMGN",
-        "display_name": "아르떼뮤지엄 강릉",
+      }
+    },
+    "2026-12-28": {
+      "OCEAN": {
+        "branch_code": "AMYS",
+        "display_name": "아르떼뮤지엄 여수",
         "status": "success",
-        "start_time": "07:30:15",
-        "end_time": "07:48:50",
-        "duration_sec": 1115,
+        "start_time": "08:00:14",
+        "end_time": "08:10:47",
+        "duration_sec": 632,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -497,15 +447,13 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-27": {
+      },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:19:02",
+        "end_time": "07:19:03",
         "duration_sec": 1125,
         "error_count": 0,
         "warning_count": 0,
@@ -522,22 +470,22 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:54:24",
-            "duration_sec": 243,
+            "end_time": "10:15:02",
+            "duration_sec": 253,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261227_플팝카페_자동화.json"
+            "log_file_name": "261228_플팝카페_자동화.json"
           }
         ]
       },
-      "OCEAN": {
-        "branch_code": "AMYS",
-        "display_name": "아르떼뮤지엄 여수",
+      "VALLEY": {
+        "branch_code": "AMGN",
+        "display_name": "아르떼뮤지엄 강릉",
         "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:11:03",
-        "duration_sec": 648,
+        "start_time": "07:30:15",
+        "end_time": "07:48:50",
+        "duration_sec": 1115,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -549,14 +497,16 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
-      "VALLEY": {
-        "branch_code": "AMGN",
-        "display_name": "아르떼뮤지엄 강릉",
+      }
+    },
+    "2026-12-27": {
+      "OCEAN": {
+        "branch_code": "AMYS",
+        "display_name": "아르떼뮤지엄 여수",
         "status": "success",
-        "start_time": "07:30:15",
-        "end_time": "07:48:43",
-        "duration_sec": 1108,
+        "start_time": "08:00:14",
+        "end_time": "08:11:03",
+        "duration_sec": 648,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -606,16 +556,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-26": {
+      },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:18:58",
-        "duration_sec": 1120,
+        "end_time": "07:19:02",
+        "duration_sec": 1125,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -631,22 +579,22 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:54:08",
-            "duration_sec": 226,
+            "end_time": "07:54:24",
+            "duration_sec": 243,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261226_플팝카페_자동화.json"
+            "log_file_name": "261227_플팝카페_자동화.json"
           }
         ]
       },
-      "OCEAN": {
-        "branch_code": "AMYS",
-        "display_name": "아르떼뮤지엄 여수",
+      "VALLEY": {
+        "branch_code": "AMGN",
+        "display_name": "아르떼뮤지엄 강릉",
         "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:10:44",
-        "duration_sec": 630,
+        "start_time": "07:30:15",
+        "end_time": "07:48:43",
+        "duration_sec": 1108,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -658,14 +606,16 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
-      "VALLEY": {
-        "branch_code": "AMGN",
-        "display_name": "아르떼뮤지엄 강릉",
+      }
+    },
+    "2026-12-26": {
+      "OCEAN": {
+        "branch_code": "AMYS",
+        "display_name": "아르떼뮤지엄 여수",
         "status": "success",
-        "start_time": "07:30:15",
-        "end_time": "07:49:00",
-        "duration_sec": 1124,
+        "start_time": "08:00:14",
+        "end_time": "08:10:44",
+        "duration_sec": 630,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -715,16 +665,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-25": {
+      },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:18:50",
-        "duration_sec": 1112,
+        "end_time": "07:18:58",
+        "duration_sec": 1120,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -740,22 +688,22 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:53:59",
-            "duration_sec": 217,
+            "end_time": "07:54:08",
+            "duration_sec": 226,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261225_플팝카페_자동화.json"
+            "log_file_name": "261226_플팝카페_자동화.json"
           }
         ]
       },
-      "OCEAN": {
-        "branch_code": "AMYS",
-        "display_name": "아르떼뮤지엄 여수",
+      "VALLEY": {
+        "branch_code": "AMGN",
+        "display_name": "아르떼뮤지엄 강릉",
         "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:10:06",
-        "duration_sec": 591,
+        "start_time": "07:30:15",
+        "end_time": "07:49:00",
+        "duration_sec": 1124,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -767,14 +715,16 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
-      "VALLEY": {
-        "branch_code": "AMGN",
-        "display_name": "아르떼뮤지엄 강릉",
+      }
+    },
+    "2026-12-25": {
+      "OCEAN": {
+        "branch_code": "AMYS",
+        "display_name": "아르떼뮤지엄 여수",
         "status": "success",
-        "start_time": "07:30:17",
-        "end_time": "07:48:59",
-        "duration_sec": 1122,
+        "start_time": "08:00:14",
+        "end_time": "08:10:06",
+        "duration_sec": 591,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -824,16 +774,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-24": {
+      },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:18:55",
-        "duration_sec": 1117,
+        "end_time": "07:18:50",
+        "duration_sec": 1112,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -849,22 +797,22 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:54:02",
-            "duration_sec": 221,
+            "end_time": "07:53:59",
+            "duration_sec": 217,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261224_플팝카페_자동화.json"
+            "log_file_name": "261225_플팝카페_자동화.json"
           }
         ]
       },
-      "OCEAN": {
-        "branch_code": "AMYS",
-        "display_name": "아르떼뮤지엄 여수",
+      "VALLEY": {
+        "branch_code": "AMGN",
+        "display_name": "아르떼뮤지엄 강릉",
         "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:10:51",
-        "duration_sec": 636,
+        "start_time": "07:30:17",
+        "end_time": "07:48:59",
+        "duration_sec": 1122,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -876,14 +824,16 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
-      "VALLEY": {
-        "branch_code": "AMGN",
-        "display_name": "아르떼뮤지엄 강릉",
+      }
+    },
+    "2026-12-24": {
+      "OCEAN": {
+        "branch_code": "AMYS",
+        "display_name": "아르떼뮤지엄 여수",
         "status": "success",
-        "start_time": "07:30:15",
-        "end_time": "07:48:38",
-        "duration_sec": 1103,
+        "start_time": "08:00:14",
+        "end_time": "08:10:51",
+        "duration_sec": 636,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -933,16 +883,14 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      }
-    },
-    "2026-12-23": {
+      },
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:18:25",
-        "duration_sec": 1087,
+        "end_time": "07:18:55",
+        "duration_sec": 1117,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -959,21 +907,21 @@
             "label": "플팝카페",
             "status": "success",
             "end_time": "07:54:02",
-            "duration_sec": 220,
+            "duration_sec": 221,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261223_플팝카페_자동화.json"
+            "log_file_name": "261224_플팝카페_자동화.json"
           }
         ]
       },
-      "OCEAN": {
-        "branch_code": "AMYS",
-        "display_name": "아르떼뮤지엄 여수",
+      "VALLEY": {
+        "branch_code": "AMGN",
+        "display_name": "아르떼뮤지엄 강릉",
         "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:10:53",
-        "duration_sec": 638,
+        "start_time": "07:30:15",
+        "end_time": "07:48:38",
+        "duration_sec": 1103,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -985,14 +933,16 @@
         "slack_status": "발송",
         "is_retry": false,
         "log_file": ""
-      },
-      "VALLEY": {
-        "branch_code": "AMGN",
-        "display_name": "아르떼뮤지엄 강릉",
+      }
+    },
+    "2026-12-23": {
+      "OCEAN": {
+        "branch_code": "AMYS",
+        "display_name": "아르떼뮤지엄 여수",
         "status": "success",
-        "start_time": "07:30:15",
-        "end_time": "07:52:08",
-        "duration_sec": 1313,
+        "start_time": "08:00:14",
+        "end_time": "08:10:53",
+        "duration_sec": 638,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -1031,6 +981,56 @@
         "start_time": "08:00:14",
         "end_time": "08:15:59",
         "duration_sec": 945,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
+      },
+      "ISLAND": {
+        "branch_code": "AMJJ",
+        "display_name": "아르떼뮤지엄 제주",
+        "status": "success",
+        "start_time": "07:00:17",
+        "end_time": "07:18:25",
+        "duration_sec": 1087,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": "",
+        "sub_status": [
+          {
+            "label": "플팝카페",
+            "status": "success",
+            "end_time": "07:54:02",
+            "duration_sec": 220,
+            "error_count": 0,
+            "warning_count": 0,
+            "error_summary": "",
+            "log_file_name": "261223_플팝카페_자동화.json"
+          }
+        ]
+      },
+      "VALLEY": {
+        "branch_code": "AMGN",
+        "display_name": "아르떼뮤지엄 강릉",
+        "status": "success",
+        "start_time": "07:30:15",
+        "end_time": "07:52:08",
+        "duration_sec": 1313,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
