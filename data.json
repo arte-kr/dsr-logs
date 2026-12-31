@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T12:05:33",
+  "generated_at": "2026-12-31T12:10:03",
   "dates": [
     "2026-12-31",
     "2026-12-30",
@@ -230,36 +230,37 @@
       }
     },
     "2026-12-30": {
-      "ISLAND": {
-        "branch_code": "AMJJ",
-        "display_name": "아르떼뮤지엄 제주",
+      "KIDS": {
+        "branch_code": "AKJJ",
+        "display_name": "아르떼키즈파크 제주",
         "status": "success",
-        "start_time": "07:00:17",
-        "end_time": "07:19:41",
-        "duration_sec": 1163,
+        "start_time": "10:14:24",
+        "end_time": "10:29:45",
+        "duration_sec": 921,
         "error_count": 0,
-        "warning_count": 0,
+        "warning_count": 1,
         "error_summary": "",
         "error_lines": [],
-        "warning_lines": [],
+        "warning_lines": [
+          "10:14:31 [WARNING] manifest 항목 없음 + 편의점 데이터 없음 — P2-3 실행 여부 확인 필요"
+        ],
         "file_status": "완료",
         "mail_status": "완료",
         "kpi_status": "완료",
         "slack_status": "발송",
-        "is_retry": false,
+        "is_retry": true,
         "log_file": "",
-        "sub_status": [
-          {
-            "label": "플팝카페",
-            "status": "success",
-            "end_time": "07:54:30",
-            "duration_sec": 248,
-            "error_count": 0,
-            "warning_count": 0,
-            "error_summary": "",
-            "log_file_name": "261230_플팝카페_자동화.json"
-          }
-        ]
+        "error_recovered": {
+          "first_seen": "2026-12-30T08:30:03",
+          "recovered_at": "2026-12-31T10:30:03",
+          "summary": "P2→P1 처리 중단 — 종료코드 1",
+          "error_lines": [
+            "08:09:09 [ERROR] [보강-메일] 2026-12-29 파일 검증 실패 — 잘못된 파일이므로 발송하지 않고 보강 중단: ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
+            "08:09:09 [ERROR] ============================================================",
+            "08:09:09 [ERROR] 보강 대상 파일이 오류 상태입니다 — 신규 날짜 생성을 중단합니다.",
+            "08:09:09 [ERROR] 해당 파일을 직접 확인·수정한 뒤 프로그램을 다시 실행해주세요."
+          ]
+        }
       },
       "VALLEY": {
         "branch_code": "AMGN",
@@ -326,54 +327,18 @@
         "log_file": "",
         "error_first_seen": "2026-12-30T08:10:03"
       },
-      "KIDS": {
-        "branch_code": "AKJJ",
-        "display_name": "아르떼키즈파크 제주",
-        "status": "success",
-        "start_time": "10:14:24",
-        "end_time": "10:29:45",
-        "duration_sec": 921,
-        "error_count": 0,
-        "warning_count": 1,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [
-          "10:14:31 [WARNING] manifest 항목 없음 + 편의점 데이터 없음 — P2-3 실행 여부 확인 필요"
-        ],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": true,
-        "log_file": "",
-        "error_recovered": {
-          "first_seen": "2026-12-30T08:30:03",
-          "recovered_at": "2026-12-31T10:30:03",
-          "summary": "P2→P1 처리 중단 — 종료코드 1",
-          "error_lines": [
-            "08:09:09 [ERROR] [보강-메일] 2026-12-29 파일 검증 실패 — 잘못된 파일이므로 발송하지 않고 보강 중단: ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
-            "08:09:09 [ERROR] ============================================================",
-            "08:09:09 [ERROR] 보강 대상 파일이 오류 상태입니다 — 신규 날짜 생성을 중단합니다.",
-            "08:09:09 [ERROR] 해당 파일을 직접 확인·수정한 뒤 프로그램을 다시 실행해주세요."
-          ]
-        }
-      }
-    },
-    "2026-12-29": {
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
-        "start_time": "10:06:50",
-        "end_time": "10:14:31",
-        "duration_sec": 461,
+        "start_time": "07:00:17",
+        "end_time": "07:19:41",
+        "duration_sec": 1163,
         "error_count": 0,
-        "warning_count": 1,
+        "warning_count": 0,
         "error_summary": "",
         "error_lines": [],
-        "warning_lines": [
-          "10:06:58 [WARNING] manifest 항목 없음 + 편의점 데이터 없음 — P2-3 실행 여부 확인 필요"
-        ],
+        "warning_lines": [],
         "file_status": "완료",
         "mail_status": "완료",
         "kpi_status": "완료",
@@ -384,22 +349,43 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "10:21:30",
-            "duration_sec": 354,
-            "error_count": 1,
-            "warning_count": 1,
+            "end_time": "07:54:30",
+            "duration_sec": 248,
+            "error_count": 0,
+            "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261229_플팝카페_자동화.json"
+            "log_file_name": "261230_플팝카페_자동화.json"
           }
-        ],
+        ]
+      }
+    },
+    "2026-12-29": {
+      "KIDS": {
+        "branch_code": "AKJJ",
+        "display_name": "아르떼키즈파크 제주",
+        "status": "success",
+        "start_time": "10:14:24",
+        "end_time": "10:29:45",
+        "duration_sec": 921,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": "",
         "error_recovered": {
-          "first_seen": "2026-12-30T08:00:04",
-          "recovered_at": "2026-12-30T10:15:03",
+          "first_seen": "2026-12-30T08:20:03",
+          "recovered_at": "2026-12-31T10:30:03",
           "summary": "P2→P1 처리 중단 — 종료코드 1",
           "error_lines": [
-            "07:15:14 [ERROR] [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
-            "07:15:14 [ERROR] [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
-            "07:15:14 [ERROR] 처리 실패 [2026-12-29]: [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)"
+            "08:16:40 [ERROR] [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
+            "08:16:40 [ERROR] [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
+            "08:16:40 [ERROR] 처리 실패 [2026-12-29]: [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)"
           ]
         }
       },
@@ -467,49 +453,20 @@
         "log_file": "",
         "error_first_seen": "2026-12-30T08:00:04"
       },
-      "KIDS": {
-        "branch_code": "AKJJ",
-        "display_name": "아르떼키즈파크 제주",
-        "status": "success",
-        "start_time": "10:14:24",
-        "end_time": "10:29:45",
-        "duration_sec": 921,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": "",
-        "error_recovered": {
-          "first_seen": "2026-12-30T08:20:03",
-          "recovered_at": "2026-12-31T10:30:03",
-          "summary": "P2→P1 처리 중단 — 종료코드 1",
-          "error_lines": [
-            "08:16:40 [ERROR] [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
-            "08:16:40 [ERROR] [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
-            "08:16:40 [ERROR] 처리 실패 [2026-12-29]: [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)"
-          ]
-        }
-      }
-    },
-    "2026-12-28": {
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
-        "start_time": "07:00:17",
-        "end_time": "07:19:03",
-        "duration_sec": 1125,
+        "start_time": "10:06:50",
+        "end_time": "10:14:31",
+        "duration_sec": 461,
         "error_count": 0,
-        "warning_count": 0,
+        "warning_count": 1,
         "error_summary": "",
         "error_lines": [],
-        "warning_lines": [],
+        "warning_lines": [
+          "10:06:58 [WARNING] manifest 항목 없음 + 편의점 데이터 없음 — P2-3 실행 여부 확인 필요"
+        ],
         "file_status": "완료",
         "mail_status": "완료",
         "kpi_status": "완료",
@@ -520,14 +477,45 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "10:15:02",
-            "duration_sec": 253,
-            "error_count": 0,
-            "warning_count": 0,
+            "end_time": "10:21:30",
+            "duration_sec": 354,
+            "error_count": 1,
+            "warning_count": 1,
             "error_summary": "",
-            "log_file_name": "261228_플팝카페_자동화.json"
+            "log_file_name": "261229_플팝카페_자동화.json"
           }
-        ]
+        ],
+        "error_recovered": {
+          "first_seen": "2026-12-30T08:00:04",
+          "recovered_at": "2026-12-30T10:15:03",
+          "summary": "P2→P1 처리 중단 — 종료코드 1",
+          "error_lines": [
+            "07:15:14 [ERROR] [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
+            "07:15:14 [ERROR] [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)",
+            "07:15:14 [ERROR] 처리 실패 [2026-12-29]: [2026-12-29] 검증 실패: [STEP3] 재검증 후에도 오류 — ⚠️ STEP3 오류: 매출파일_수량금액합계검증 (값=오류)"
+          ]
+        }
+      }
+    },
+    "2026-12-28": {
+      "KIDS": {
+        "branch_code": "AKJJ",
+        "display_name": "아르떼키즈파크 제주",
+        "status": "success",
+        "start_time": "08:00:14",
+        "end_time": "08:16:33",
+        "duration_sec": 978,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
       },
       "VALLEY": {
         "branch_code": "AMGN",
@@ -586,33 +574,12 @@
         "is_retry": false,
         "log_file": ""
       },
-      "KIDS": {
-        "branch_code": "AKJJ",
-        "display_name": "아르떼키즈파크 제주",
-        "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:16:33",
-        "duration_sec": 978,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": ""
-      }
-    },
-    "2026-12-27": {
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:19:02",
+        "end_time": "07:19:03",
         "duration_sec": 1125,
         "error_count": 0,
         "warning_count": 0,
@@ -629,14 +596,35 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:54:24",
-            "duration_sec": 243,
+            "end_time": "10:15:02",
+            "duration_sec": 253,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261227_플팝카페_자동화.json"
+            "log_file_name": "261228_플팝카페_자동화.json"
           }
         ]
+      }
+    },
+    "2026-12-27": {
+      "KIDS": {
+        "branch_code": "AKJJ",
+        "display_name": "아르떼키즈파크 제주",
+        "status": "success",
+        "start_time": "08:00:13",
+        "end_time": "08:16:16",
+        "duration_sec": 962,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
       },
       "VALLEY": {
         "branch_code": "AMGN",
@@ -695,34 +683,13 @@
         "is_retry": false,
         "log_file": ""
       },
-      "KIDS": {
-        "branch_code": "AKJJ",
-        "display_name": "아르떼키즈파크 제주",
-        "status": "success",
-        "start_time": "08:00:13",
-        "end_time": "08:16:16",
-        "duration_sec": 962,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": ""
-      }
-    },
-    "2026-12-26": {
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:18:58",
-        "duration_sec": 1120,
+        "end_time": "07:19:02",
+        "duration_sec": 1125,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -738,14 +705,35 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:54:08",
-            "duration_sec": 226,
+            "end_time": "07:54:24",
+            "duration_sec": 243,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261226_플팝카페_자동화.json"
+            "log_file_name": "261227_플팝카페_자동화.json"
           }
         ]
+      }
+    },
+    "2026-12-26": {
+      "KIDS": {
+        "branch_code": "AKJJ",
+        "display_name": "아르떼키즈파크 제주",
+        "status": "success",
+        "start_time": "08:00:14",
+        "end_time": "08:15:55",
+        "duration_sec": 940,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
       },
       "VALLEY": {
         "branch_code": "AMGN",
@@ -804,34 +792,13 @@
         "is_retry": false,
         "log_file": ""
       },
-      "KIDS": {
-        "branch_code": "AKJJ",
-        "display_name": "아르떼키즈파크 제주",
-        "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:15:55",
-        "duration_sec": 940,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": ""
-      }
-    },
-    "2026-12-25": {
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:18:50",
-        "duration_sec": 1112,
+        "end_time": "07:18:58",
+        "duration_sec": 1120,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -847,14 +814,35 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:53:59",
-            "duration_sec": 217,
+            "end_time": "07:54:08",
+            "duration_sec": 226,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261225_플팝카페_자동화.json"
+            "log_file_name": "261226_플팝카페_자동화.json"
           }
         ]
+      }
+    },
+    "2026-12-25": {
+      "KIDS": {
+        "branch_code": "AKJJ",
+        "display_name": "아르떼키즈파크 제주",
+        "status": "success",
+        "start_time": "08:00:14",
+        "end_time": "08:42:47",
+        "duration_sec": 2553,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
       },
       "VALLEY": {
         "branch_code": "AMGN",
@@ -913,34 +901,13 @@
         "is_retry": false,
         "log_file": ""
       },
-      "KIDS": {
-        "branch_code": "AKJJ",
-        "display_name": "아르떼키즈파크 제주",
-        "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:42:47",
-        "duration_sec": 2553,
-        "error_count": 0,
-        "warning_count": 0,
-        "error_summary": "",
-        "error_lines": [],
-        "warning_lines": [],
-        "file_status": "완료",
-        "mail_status": "완료",
-        "kpi_status": "완료",
-        "slack_status": "발송",
-        "is_retry": false,
-        "log_file": ""
-      }
-    },
-    "2026-12-24": {
       "ISLAND": {
         "branch_code": "AMJJ",
         "display_name": "아르떼뮤지엄 제주",
         "status": "success",
         "start_time": "07:00:17",
-        "end_time": "07:18:55",
-        "duration_sec": 1117,
+        "end_time": "07:18:50",
+        "duration_sec": 1112,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -956,14 +923,35 @@
           {
             "label": "플팝카페",
             "status": "success",
-            "end_time": "07:54:02",
-            "duration_sec": 221,
+            "end_time": "07:53:59",
+            "duration_sec": 217,
             "error_count": 0,
             "warning_count": 0,
             "error_summary": "",
-            "log_file_name": "261224_플팝카페_자동화.json"
+            "log_file_name": "261225_플팝카페_자동화.json"
           }
         ]
+      }
+    },
+    "2026-12-24": {
+      "KIDS": {
+        "branch_code": "AKJJ",
+        "display_name": "아르떼키즈파크 제주",
+        "status": "success",
+        "start_time": "08:00:14",
+        "end_time": "08:16:05",
+        "duration_sec": 950,
+        "error_count": 0,
+        "warning_count": 0,
+        "error_summary": "",
+        "error_lines": [],
+        "warning_lines": [],
+        "file_status": "완료",
+        "mail_status": "완료",
+        "kpi_status": "완료",
+        "slack_status": "발송",
+        "is_retry": false,
+        "log_file": ""
       },
       "VALLEY": {
         "branch_code": "AMGN",
@@ -1022,13 +1010,13 @@
         "is_retry": false,
         "log_file": ""
       },
-      "KIDS": {
-        "branch_code": "AKJJ",
-        "display_name": "아르떼키즈파크 제주",
+      "ISLAND": {
+        "branch_code": "AMJJ",
+        "display_name": "아르떼뮤지엄 제주",
         "status": "success",
-        "start_time": "08:00:14",
-        "end_time": "08:16:05",
-        "duration_sec": 950,
+        "start_time": "07:00:17",
+        "end_time": "07:18:55",
+        "duration_sec": 1117,
         "error_count": 0,
         "warning_count": 0,
         "error_summary": "",
@@ -1039,7 +1027,19 @@
         "kpi_status": "완료",
         "slack_status": "발송",
         "is_retry": false,
-        "log_file": ""
+        "log_file": "",
+        "sub_status": [
+          {
+            "label": "플팝카페",
+            "status": "success",
+            "end_time": "07:54:02",
+            "duration_sec": 221,
+            "error_count": 0,
+            "warning_count": 0,
+            "error_summary": "",
+            "log_file_name": "261224_플팝카페_자동화.json"
+          }
+        ]
       }
     },
     "2026-12-23": {
